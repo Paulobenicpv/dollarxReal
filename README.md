@@ -1,2 +1,7 @@
 Correção de indexação no matplotlib (uso de numpy/.iloc) e guards para séries curtas.
 # dollarxReal
+
+
+Este projeto em Python foi desenvolvido para automatizar todo o processo de análise cambial do par USD/BRL (Dólar x Real), transformando dados brutos em informações estratégicas de alto valor. Ele elimina tarefas manuais e integra em um único fluxo as principais etapas de um pipeline de dados moderno: coleta automática de informações oficiais da cotação PTAX diretamente da API Olinda do Banco Central, tratamento e transformação dos dados com normalização de datas, limpeza de duplicatas e cálculo da média diária, além da geração automática de métricas financeiras como variação absoluta e percentual, preço médio do período, volatilidade anualizada e número de observações disponíveis.
+O projeto também produz visualizações em alta resolução que facilitam a interpretação de tendências e padrões do mercado cambial, aplicando médias móveis para análises mais claras e precisas. Todos os resultados são exportados em formatos prontos para uso como CSV, JSON e PNG, permitindo integração direta com dashboards, relatórios executivos e sistemas corporativos de apoio à decisão.
+Ao unir engenharia de dados, estatística e visualização em um único pipeline, esta solução oferece uma forma eficiente e confiável de monitorar a variação do dólar frente ao real, apoiar estratégias de hedge, gestão de risco e tomada de decisões financeiras com base em dados automatizados e atualizados.
